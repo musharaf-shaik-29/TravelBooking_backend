@@ -6,7 +6,7 @@ const cors = require("cors");
 const router = require("./routes/userRoutes")
 const dbconnect = async () => {
     try{
-        await mongoose.connect("mongodb+srv://gameanimator2004:Imbcjuce3kjQlGiP@cluster0.kaz7scr.mongodb.net/");
+        await mongoose.connect("mongodb+srv://musharafshaik29_db_user:dIH08k4fTLGnuu29@cluster0.tpv6k3n.mongodb.net/tabs_db?appName=Cluster0");
         console.log("db connect");
     }
     //mongodb://localhost:27017/
